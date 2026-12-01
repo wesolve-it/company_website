@@ -124,9 +124,7 @@
   --tw-contain-style:  ;
 }
 
-/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */
-
-/*
+/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com *//*
 1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
 2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
 */
@@ -443,7 +441,6 @@ menu {
 /*
 Reset default styling for dialogs.
 */
-
 dialog {
   padding: 0;
 }
@@ -484,7 +481,6 @@ button,
 /*
 Make sure disabled buttons don't get the pointer cursor.
 */
-
 :disabled {
   cursor: default;
 }
@@ -518,43 +514,34 @@ video {
 }
 
 /* Make elements with the HTML hidden attribute stay hidden by default */
-
 [hidden]:where(:not([hidden="until-found"])) {
   display: none;
 }
-
-body {
+  body {
   font-family: Onest, sans-serif;
 }
-
-html.dark {
+  html.dark {
     color-scheme: dark;
     background-color: #171f35;
   }
-
-/* Sicherheitsnetz gegen Überlauf durch lange Wörter; gezielte Trennstellen via &shy; im Markup */
-
-h1, h2, h3 {
+  /* Sicherheitsnetz gegen Überlauf durch lange Wörter; gezielte Trennstellen via &shy; im Markup */
+  h1, h2, h3 {
     overflow-wrap: break-word;
     /* Zeilen gleichmäßig verteilen statt einzelne Wörter in die letzte Zeile zu schieben */
     text-wrap: balance;
   }
-
-p, blockquote, li {
+  p, blockquote, li {
     text-wrap: pretty;
   }
-
-::-moz-selection {
+  ::-moz-selection {
     background-color: #ff9f8d;
     color: #171f35;
   }
-
-::selection {
+  ::selection {
     background-color: #ff9f8d;
     color: #171f35;
   }
-
-@media (prefers-reduced-motion: no-preference) {
+  @media (prefers-reduced-motion: no-preference) {
     html {
       scroll-behavior: smooth;
     }
@@ -605,7 +592,7 @@ p, blockquote, li {
     max-width: 1536px;
   }
 }
-.btn-primary {
+  .btn-primary {
   display: inline-flex;
   min-height: 3rem;
   align-items: center;
@@ -628,17 +615,17 @@ p, blockquote, li {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 200ms;
 }
-.btn-primary:hover {
+  .btn-primary:hover {
   --tw-bg-opacity: 1;
   background-color: rgb(54 69 105 / var(--tw-bg-opacity, 1));
 }
-.btn-primary:focus-visible {
+  .btn-primary:focus-visible {
   outline-style: solid;
   outline-width: 2px;
   outline-offset: 4px;
   outline-color: #ab343d;
 }
-.btn-secondary {
+  .btn-secondary {
   display: inline-flex;
   min-height: 3rem;
   align-items: center;
@@ -664,17 +651,17 @@ p, blockquote, li {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 200ms;
 }
-.btn-secondary:hover {
+  .btn-secondary:hover {
   --tw-border-opacity: 1;
   border-color: rgb(241 82 86 / var(--tw-border-opacity, 1));
 }
-.btn-secondary:focus-visible {
+  .btn-secondary:focus-visible {
   outline-style: solid;
   outline-width: 2px;
   outline-offset: 4px;
   outline-color: #ab343d;
 }
-.btn-secondary:is(.dark *) {
+  .btn-secondary:is(.dark *) {
   --tw-border-opacity: 1;
   border-color: rgb(65 75 101 / var(--tw-border-opacity, 1));
   --tw-bg-opacity: 1;
@@ -682,21 +669,21 @@ p, blockquote, li {
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
-.section-title {
+  .section-title {
   margin-top: 1rem;
   font-size: clamp(2rem,4vw,3.5rem);
   font-weight: 700;
   line-height: 1.08;
   letter-spacing: -0.035em;
 }
-.form-label {
+  .form-label {
   margin-bottom: 0.5rem;
   display: block;
   font-size: 0.875rem;
   line-height: 1.25rem;
   font-weight: 600;
 }
-.form-input {
+  .form-input {
   display: block;
   width: 100%;
   border-radius: 0.5rem;
@@ -717,19 +704,19 @@ p, blockquote, li {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 200ms;
 }
-.form-input::-moz-placeholder {
+  .form-input::-moz-placeholder {
   --tw-text-opacity: 1;
   color: rgb(82 96 121 / var(--tw-text-opacity, 1));
 }
-.form-input::placeholder {
+  .form-input::placeholder {
   --tw-text-opacity: 1;
   color: rgb(82 96 121 / var(--tw-text-opacity, 1));
 }
-.form-input:hover {
+  .form-input:hover {
   --tw-border-opacity: 1;
   border-color: rgb(82 96 121 / var(--tw-border-opacity, 1));
 }
-.form-input:focus {
+  .form-input:focus {
   --tw-border-opacity: 1;
   border-color: rgb(36 47 77 / var(--tw-border-opacity, 1));
   outline: 2px solid transparent;
@@ -739,7 +726,7 @@ p, blockquote, li {
   box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
   --tw-ring-color: rgb(255 159 141 / 0.4);
 }
-.form-input:is(.dark *) {
+  .form-input:is(.dark *) {
   --tw-border-opacity: 1;
   border-color: rgb(65 75 101 / var(--tw-border-opacity, 1));
   --tw-bg-opacity: 1;
@@ -747,20 +734,20 @@ p, blockquote, li {
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
-.form-input:is(.dark *)::-moz-placeholder {
+  .form-input:is(.dark *)::-moz-placeholder {
   --tw-text-opacity: 1;
   color: rgb(198 205 221 / var(--tw-text-opacity, 1));
 }
-.form-input:is(.dark *)::placeholder {
+  .form-input:is(.dark *)::placeholder {
   --tw-text-opacity: 1;
   color: rgb(198 205 221 / var(--tw-text-opacity, 1));
 }
-.form-input:focus:is(.dark *) {
+  .form-input:focus:is(.dark *) {
   --tw-border-opacity: 1;
   border-color: rgb(255 159 141 / var(--tw-border-opacity, 1));
   --tw-ring-color: rgb(255 159 141 / 0.2);
 }
-.device-tablet {
+  .device-tablet {
   position: relative;
   margin-left: auto;
   margin-right: auto;
@@ -776,12 +763,12 @@ p, blockquote, li {
   box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
   --tw-ring-color: rgb(0 0 0 / 0.6);
 }
-.device-screen {
+  .device-screen {
   display: block;
   width: 100%;
   border-radius: 0.625rem;
 }
-.phone-pair {
+  .phone-pair {
   margin-left: auto;
   margin-right: auto;
   display: grid;
@@ -789,10 +776,10 @@ p, blockquote, li {
   align-items: flex-start;
   gap: 8%;
 }
-.phone-pair-offset {
+  .phone-pair-offset {
   margin-top: 18%;
 }
-.device-phone {
+  .device-phone {
   position: relative;
   border-radius: 18%/8.4%;
   --tw-bg-opacity: 1;
@@ -806,7 +793,7 @@ p, blockquote, li {
   box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
   --tw-ring-color: rgb(0 0 0 / 0.6);
 }
-.device-phone::after {
+  .device-phone::after {
     content: '';
     position: absolute;
     left: 50%;
@@ -819,14 +806,14 @@ p, blockquote, li {
     --tw-bg-opacity: 1;
     background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
   }
-.device-phone-screen {
+  .device-phone-screen {
   aspect-ratio: 6/13;
   overflow: hidden;
   border-radius: 14%/6.5%;
   --tw-bg-opacity: 1;
   background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
 }
-.device-phone-screen img {
+  .device-phone-screen img {
   height: 100%;
   width: 100%;
   --tw-scale-x: 1.04;
@@ -835,7 +822,7 @@ p, blockquote, li {
   -o-object-fit: cover;
      object-fit: cover;
 }
-.tag {
+  .tag {
   display: inline-flex;
   border-radius: 0.375rem;
   --tw-bg-opacity: 1;
@@ -850,7 +837,7 @@ p, blockquote, li {
   --tw-text-opacity: 1;
   color: rgb(36 47 77 / var(--tw-text-opacity, 1));
 }
-.tag:is(.dark *) {
+  .tag:is(.dark *) {
   --tw-bg-opacity: 1;
   background-color: rgb(30 40 65 / var(--tw-bg-opacity, 1));
   --tw-text-opacity: 1;
@@ -1397,22 +1384,17 @@ p, blockquote, li {
 }
 .backdrop-blur-md {
   --tw-backdrop-blur: blur(12px);
-  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
   backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
 }
 .backdrop-blur-sm {
   --tw-backdrop-blur: blur(4px);
-  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
   backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
 }
 .backdrop-filter {
-  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
   backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
 }
 .transition {
-  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
   transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
-  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
