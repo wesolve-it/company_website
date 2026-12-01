@@ -8,7 +8,6 @@ if (siteKey && !/^[A-Za-z0-9_-]+$/.test(siteKey)) {
 
 for (const [page, noscript] of [
   ["../kontakt.html", "Bitte aktiviere JavaScript oder kontaktiere uns per E-Mail."],
-  ["../en/contact.html", "Please enable JavaScript or contact us by email."],
 ]) {
 const file = path.join(__dirname, page);
 const html = fs.readFileSync(file, "utf8");
