@@ -1545,7 +1545,7 @@
 }
 
 .contact-form .form-input:focus-visible { outline-offset: 2px; }
-.contact-consent { accent-color: var(--accent-text); }
+.contact-consent { width: 1.25rem; height: 1.25rem; margin-top: .125rem; accent-color: var(--accent-text); }
 
 .contact-form [data-netlify-recaptcha]:empty { display: none; }
 .contact-form [data-netlify-recaptcha] { overflow-x: auto; }
@@ -1651,6 +1651,7 @@
 .case-browser-bar span:nth-child(2) { background: var(--orange); }
 .case-browser-bar span:nth-child(3) { background: #b9c5e6; }
 .case-browser-frame img { width: 100%; height: auto; }
+.case-tablet figcaption,
 .case-browser figcaption { margin-top: .75rem; color: #c6cddd; font-size: .8125rem; text-wrap: balance; }
 
 .service-detail-benefit { border-color: var(--line); }
@@ -1826,6 +1827,8 @@
 #cc-main .cm__title { font-size: 1.125rem; }
 #cc-main .cm__desc,
 #cc-main .pm__section-desc { line-height: 1.6; }
+/* Rechtliche Links im Banner-Fuß: mindestens 24px Tippfläche (WCAG 2.5.8) */
+#cc-main .cm__footer .cc__link { display: inline-flex; align-items: center; min-height: 1.5rem; }
 #cc-main .cm__btn,
 #cc-main .pm__btn { font-weight: 650; }
 #cc-main .cc__link,
