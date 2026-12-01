@@ -279,8 +279,6 @@
 }
 
 .home-logo-viewport {
-  container-type: inline-size;
-  overflow-x: auto;
   border: 1px solid var(--line);
   border-radius: 1rem;
   background: linear-gradient(105deg, var(--paper), #fff 46%, #fff7f2);
