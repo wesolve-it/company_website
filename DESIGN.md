@@ -179,7 +179,7 @@ A two-temperature palette: cool ink and night for structure, warm coral, orange 
 - **Label** (650, 0.8125rem): small captions and meta under titles. Sentence case, never tracked-out caps.
 
 ### Named Rules
-**The One Family Rule.** Onest is the only shipped typeface. Barlow Condensed, Montserrat and Space Grotesk remain in the Tailwind config as legacy and are never used.
+**The One Family Rule.** Onest is the only typeface, and the only font family in the Tailwind config (`font-text`).
 
 **The Long Word Rule.** Hero headlines hyphenate automatically only for long German compounds (`hyphenate-limit-chars: 12 5 5`); short words never break.
 

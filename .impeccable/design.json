@@ -304,7 +304,7 @@
       },
       {
         "name": "The One Family Rule",
-        "body": "Onest is the only shipped typeface. Barlow Condensed, Montserrat and Space Grotesk remain in the Tailwind config as legacy and are never used.",
+        "body": "Onest is the only typeface, and the only font family in the Tailwind config (`font-text`).",
         "section": "typography"
       },
       {

@@ -22,11 +22,11 @@
 
 @layer base {
   body {
-    @apply font-body;
+    @apply font-text;
   }
   html.dark {
     color-scheme: dark;
-    background-color: theme('colors.neutral.950');
+    background-color: theme('colors.night');
   }
   /* Sicherheitsnetz gegen Überlauf durch lange Wörter; gezielte Trennstellen via &shy; im Markup */
   h1, h2, h3 {

@@ -35,11 +35,8 @@ module.exports = {
         'dark-line': '#414b65',
       },
       fontFamily: {
-        heading: ['"Barlow Condensed"', 'sans-serif'],
-        body: ['Montserrat', 'sans-serif'],
-        // Startseite: Onest für Überschriften und Fließtext
+        // Onest ist die einzige Schrift der Seite (selbst gehostet in assets/fonts/)
         text: ['Onest', 'sans-serif'],
-        display: ['"Space Grotesk"', 'sans-serif'],
       },
       animation: {
         'infinite-scroll': 'infinite-scroll 30s linear infinite',
