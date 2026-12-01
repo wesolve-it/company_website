@@ -1,6 +1,6 @@
 # Keyword-Strategie wesolve-IT
 
-Stand: 24.11.2026. Suchvolumen sind **noch nicht validiert**. Prüfe die Begriffe im
+Stand: 01.12.2026. Suchvolumen sind **noch nicht validiert**. Prüfe die Begriffe im
 Google Keyword Planner (kostenlos mit Google-Ads-Konto) und nach 4–8 Wochen in der
 Search Console unter „Leistung → Suchanfragen“. Behalte die Begriffe, für die es dort
 Impressionen gibt, und streiche die übrigen.
@@ -12,6 +12,28 @@ Impressionen gibt, und streiche die übrigen.
 2. **Eine Seite pro Suchabsicht.** Zwei Seiten für dasselbe Keyword konkurrieren
    miteinander (Kannibalisierung), und beide ranken schlechter.
 3. **Ort + Leistung** für die Hauptseiten, **Problem-Fragen** für Ratgeber-Inhalte.
+
+## Strategische Reihenfolge
+
+Die Startseite positioniert wesolve-IT nicht als beliebige Full-Service-Agentur,
+sondern als persönlichen Anbieter für Software und Prozessdigitalisierung. Daraus
+ergibt sich diese Reihenfolge für Inhalte, interne Links und spätere Offpage-Arbeit:
+
+1. **Kernangebot:** Softwareentwicklung Nürnberg, Individualsoftware Nürnberg,
+   Webapp-Entwicklung Nürnberg und App entwickeln lassen Nürnberg.
+2. **Ergänzende Leistungen:** Webseite erstellen lassen Nürnberg, Webdesign
+   Nürnberg sowie SEO Nürnberg / lokale Suchmaschinenoptimierung.
+3. **Spezialisierte Ergänzungen:** KI-Automation für Unternehmen und
+   Conversion-Optimierung. Diese Begriffe werden nur dort ausgebaut, wo echte
+   Projekte, Ergebnisse oder belastbare Fachinhalte vorliegen.
+4. **Branchen-Long-Tails:** Vereinssoftware, Verleihsoftware, Online-Terminbuchung
+   für Werkstätten sowie Webseiten und SEO für Gastronomie. Hier haben die
+   vorhandenen Referenzen den größten Vertrauensvorteil gegenüber allgemeinen
+   Agenturseiten.
+
+Die Leistungsübersicht benennt seit 01.12.2026 Kern- und Ergänzungsleistungen
+explizit. Webseiten, Shops und Webdesign sind dort direkt verlinkt und nicht mehr
+nur unter Webapp-Entwicklung versteckt.
 
 ## Keyword-Map: bestehende Seiten
 
