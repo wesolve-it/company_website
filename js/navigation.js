@@ -29,6 +29,13 @@ document.addEventListener("DOMContentLoaded", function() {
       const footer = document.getElementById("footer-placeholder");
       footer.innerHTML = data;
       applyHomeBrand(footer);
+      // Der Footer kommt oft erst nach dem Start von CookieConsent, dessen data-cc-Bindung
+      // ihn dann verpasst. Deshalb den Einstellungen-Button hier selbst verdrahten.
+      footer.addEventListener("click", event => {
+        if (!event.target.closest('[data-cc="show-preferencesModal"]')) return;
+        event.preventDefault();
+        if (window.CookieConsent) window.CookieConsent.showPreferences();
+      });
     });
 });
 

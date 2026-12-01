@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-19T10:31:30+00:00",
+  "generatedAt": "2026-12-01T11:25:05+00:00",
   "title": "Design System: wesolve-IT",
   "extensions": {
     "colorMeta": {
@@ -83,6 +83,78 @@
       "muted": {
         "role": "neutral",
         "displayName": "Slate Muted"
+      },
+      "ink-hover": {
+        "role": "primary",
+        "displayName": "Ink Hover"
+      },
+      "coral-soft": {
+        "role": "secondary",
+        "displayName": "Soft Coral"
+      },
+      "coral-soft-hover": {
+        "role": "secondary",
+        "displayName": "Soft Coral Hover"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface White"
+      },
+      "hero-glow": {
+        "role": "neutral",
+        "displayName": "Hero Glow"
+      },
+      "night-glow": {
+        "role": "neutral",
+        "displayName": "Night Glow"
+      },
+      "node-text": {
+        "role": "secondary",
+        "displayName": "Node Text"
+      },
+      "panel-glow": {
+        "role": "neutral",
+        "displayName": "Panel Glow"
+      },
+      "panel-line": {
+        "role": "neutral",
+        "displayName": "Panel Line"
+      },
+      "panel-line-strong": {
+        "role": "neutral",
+        "displayName": "Panel Line Strong"
+      },
+      "device": {
+        "role": "neutral",
+        "displayName": "Device Black"
+      },
+      "whatsapp": {
+        "role": "tertiary",
+        "displayName": "WhatsApp Green"
+      },
+      "dark-heading": {
+        "role": "neutral",
+        "displayName": "Dark Heading"
+      },
+      "dark-accent-text": {
+        "role": "secondary",
+        "displayName": "Dark Accent Text"
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Dark Muted"
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "Dark Surface"
+      },
+      "dark-warm": {
+        "role": "neutral",
+        "displayName": "Dark Warm"
+      },
+      "dark-line": {
+        "role": "neutral",
+        "displayName": "Dark Line"
       }
     },
     "typographyMeta": {
@@ -211,7 +283,7 @@
   ],
   "narrative": {
     "northStar": "Ink and Ember",
-    "overview": "The site reads like a well-kept workshop notebook: ink-blue type on warm white paper, with one glowing ember of coral and orange taken straight from the logo's right-hand code bracket. The ink carries everything that needs to be read and trusted (headlines, navigation, the primary button); the ember appears only where something should catch the eye: a result, an accent phrase, a focus ring, a step number.\n\nDensity is relaxed. Sections breathe, headlines are large and tightly tracked, and proof (real client projects, real results) is shown as concrete cards rather than claims. Dark night-blue bands act as calm counterweights: the process timeline and the closing contact banner on sub-pages, plus the footer. Thin orbit rings borrowed from the hero frame the top of every page so the whole site feels like one place.\n\nImplementation lives in `css/home.css`, scoped under `.brand-page` (pages opt in with that body class). The older forest-green Tailwind palette in `tailwind.config.js` is legacy and must not be used on brand pages.",
+    "overview": "The site reads like a well-kept workshop notebook: ink-blue type on warm white paper, with one glowing ember of coral and orange taken straight from the logo's right-hand code bracket. The ink carries everything that needs to be read and trusted (headlines, navigation, the primary button); the ember appears only where something should catch the eye: a result, an accent phrase, a focus ring, a step number.\n\nDensity is relaxed. Sections breathe, headlines are large and tightly tracked, and proof (real client projects, real results) is shown as concrete cards rather than claims. Dark night-blue bands act as calm counterweights: the process timeline and the closing contact banner on sub-pages, plus the footer. Thin orbit rings borrowed from the hero frame the top of every page so the whole site feels like one place.\n\nImplementation lives in `css/home.css`, scoped under `.brand-page` (pages opt in with that body class). `tailwind.config.js` exposes the same palette as Tailwind color tokens (`ink`, `coral`, `line`, `dark-line`, …) for utility classes in the partials and `css/tailwind.css` components.",
     "keyCharacteristics": [
       "Ink blue for reading, coral/orange for signalling, warm white for space",
       "One typeface (Onest) carrying every role through weight and tracking",
@@ -232,7 +304,7 @@
       },
       {
         "name": "The One Family Rule",
-        "body": "Onest is the only shipped typeface. Barlow Condensed, Montserrat and Space Grotesk remain in the Tailwind config as legacy and are never used.",
+        "body": "Onest is the only typeface, and the only font family in the Tailwind config (`font-text`).",
         "section": "typography"
       },
       {
@@ -253,7 +325,7 @@
       "**Do** keep one primary action per section; secondary paths are text links."
     ],
     "donts": [
-      "**Don't** use the legacy `wesolve-green-*` or `wesolve-accent-*` Tailwind colours on brand pages.",
+      "**Don't** reintroduce the removed forest-green/mint palette; use the DESIGN.md tokens in `tailwind.config.js`.",
       "**Don't** fill large areas with coral or orange.",
       "**Don't** use typefaces other than Onest.",
       "**Don't** put the dark logo on a dark background behind a light box; use `wesolve-tinte-koralle-hell.svg` on dark surfaces."

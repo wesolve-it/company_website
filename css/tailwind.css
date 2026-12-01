@@ -22,11 +22,11 @@
 
 @layer base {
   body {
-    @apply font-body;
+    @apply font-text;
   }
   html.dark {
     color-scheme: dark;
-    background-color: theme('colors.neutral.950');
+    background-color: theme('colors.night');
   }
   /* Sicherheitsnetz gegen Überlauf durch lange Wörter; gezielte Trennstellen via &shy; im Markup */
   h1, h2, h3 {
@@ -38,8 +38,8 @@
     text-wrap: pretty;
   }
   ::selection {
-    background-color: theme('colors.wesolve-accent.200');
-    color: theme('colors.wesolve-green.950');
+    background-color: theme('colors.coral-soft');
+    color: theme('colors.night');
   }
   @media (prefers-reduced-motion: no-preference) {
     html {
@@ -69,52 +69,52 @@ button svg[x-show="open"] {
 /* ---------- Startseite ---------- */
 @layer components {
   .btn-primary {
-    @apply inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-wesolve-accent-400 px-6 py-3 text-base font-semibold text-wesolve-green-950 transition-colors duration-200 hover:bg-wesolve-accent-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-accent-300;
+    @apply inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-ink px-6 py-3 text-base font-semibold text-white transition-colors duration-200 hover:bg-ink-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-coral-text;
   }
   .btn-secondary {
-    @apply inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-wesolve-green-200 bg-white px-6 py-3 text-base font-semibold text-wesolve-green-900 transition-colors duration-200 hover:border-wesolve-green-400 hover:bg-wesolve-green-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500 dark:border-wesolve-green-700 dark:bg-wesolve-green-900 dark:text-white dark:hover:bg-wesolve-green-800;
+    @apply inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-line bg-surface px-6 py-3 text-base font-semibold text-ink transition-colors duration-200 hover:border-coral focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-coral-text dark:border-dark-line dark:bg-ink dark:text-white;
   }
   .btn-secondary-dark {
-    @apply inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-white/25 px-6 py-3 text-base font-semibold text-white transition-colors duration-200 hover:border-white/60 hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-accent-300;
+    @apply inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-white/25 px-6 py-3 text-base font-semibold text-white transition-colors duration-200 hover:border-white/60 hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-coral;
   }
   .eyebrow {
-    @apply text-sm font-semibold uppercase tracking-[0.16em] text-wesolve-green-600 dark:text-wesolve-green-300;
+    @apply text-sm font-semibold uppercase tracking-[0.16em] text-coral-text dark:text-dark-accent-text;
   }
   .section-title {
     @apply mt-4 text-[clamp(2rem,4vw,3.5rem)] font-bold leading-[1.08] tracking-[-0.035em];
   }
   .service-card {
-    @apply relative flex min-h-80 flex-col overflow-hidden rounded-2xl border border-wesolve-green-200 bg-white p-7 transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-1 hover:border-wesolve-green-400 hover:shadow-[0_24px_70px_-36px_rgba(8,28,22,0.45)] dark:border-wesolve-green-800 dark:bg-wesolve-green-900 dark:hover:border-wesolve-green-500 sm:p-8;
+    @apply relative flex min-h-80 flex-col overflow-hidden rounded-2xl border border-line bg-surface p-7 transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-1 hover:border-coral hover:shadow-[0_24px_70px_-36px_rgba(23,31,53,0.45)] dark:border-dark-line dark:bg-ink dark:hover:border-coral-soft sm:p-8;
   }
   .case-card {
-    @apply relative overflow-hidden rounded-2xl bg-wesolve-green-950 shadow-[0_24px_70px_-40px_rgba(8,28,22,0.65)] transition-[box-shadow,transform] duration-500 hover:-translate-y-2 hover:shadow-[0_34px_90px_-42px_rgba(8,28,22,0.75)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500;
+    @apply relative overflow-hidden rounded-2xl bg-night shadow-[0_24px_70px_-40px_rgba(23,31,53,0.65)] transition-[box-shadow,transform] duration-500 hover:-translate-y-2 hover:shadow-[0_34px_90px_-42px_rgba(23,31,53,0.75)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-coral-text;
   }
   .case-image {
     @apply h-full w-full object-cover object-top transition-transform duration-700;
   }
   .ref-card {
-    @apply grid overflow-hidden rounded-2xl border border-wesolve-green-200 bg-white transition-[border-color,box-shadow] duration-300 hover:border-wesolve-green-400 hover:shadow-[0_30px_80px_-40px_rgba(8,28,22,0.5)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500 dark:border-wesolve-green-800 dark:bg-wesolve-green-900 dark:hover:border-wesolve-green-500 lg:grid-cols-2;
+    @apply grid overflow-hidden rounded-2xl border border-line bg-surface transition-[border-color,box-shadow] duration-300 hover:border-coral hover:shadow-[0_30px_80px_-40px_rgba(23,31,53,0.5)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-coral-text dark:border-dark-line dark:bg-ink dark:hover:border-coral-soft lg:grid-cols-2;
   }
   .filter-pill {
-    @apply min-h-10 shrink-0 whitespace-nowrap rounded-lg px-4 py-2 text-sm font-semibold transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-wesolve-green-500;
+    @apply min-h-10 shrink-0 whitespace-nowrap rounded-lg px-4 py-2 text-sm font-semibold transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral-text;
   }
   .ref-feature {
-    @apply grid overflow-hidden rounded-2xl border border-wesolve-green-200 bg-white transition-[border-color,box-shadow] duration-300 hover:border-wesolve-green-400 hover:shadow-[0_30px_80px_-40px_rgba(8,28,22,0.5)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500 dark:border-wesolve-green-800 dark:bg-wesolve-green-900 dark:hover:border-wesolve-green-500 lg:grid-cols-12;
+    @apply grid overflow-hidden rounded-2xl border border-line bg-surface transition-[border-color,box-shadow] duration-300 hover:border-coral hover:shadow-[0_30px_80px_-40px_rgba(23,31,53,0.5)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-coral-text dark:border-dark-line dark:bg-ink dark:hover:border-coral-soft lg:grid-cols-12;
   }
   .ref-tile {
-    @apply flex flex-col overflow-hidden rounded-2xl border border-wesolve-green-200 bg-white transition-[border-color,box-shadow] duration-300 hover:border-wesolve-green-400 hover:shadow-[0_30px_80px_-40px_rgba(8,28,22,0.5)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500 dark:border-wesolve-green-800 dark:bg-wesolve-green-900 dark:hover:border-wesolve-green-500;
+    @apply flex flex-col overflow-hidden rounded-2xl border border-line bg-surface transition-[border-color,box-shadow] duration-300 hover:border-coral hover:shadow-[0_30px_80px_-40px_rgba(23,31,53,0.5)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-coral-text dark:border-dark-line dark:bg-ink dark:hover:border-coral-soft;
   }
   .feature-item {
-    @apply bg-white p-7 dark:bg-wesolve-green-950 sm:p-8;
+    @apply bg-surface p-7 dark:bg-night sm:p-8;
   }
   .contact-channel {
-    @apply grid grid-cols-[auto_1fr_auto] items-center gap-4 rounded-xl border border-white/15 bg-white/[0.03] p-4 transition-colors duration-200 hover:border-wesolve-accent-300/70 hover:bg-white/[0.07] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-accent-300;
+    @apply grid grid-cols-[auto_1fr_auto] items-center gap-4 rounded-xl border border-white/15 bg-white/[0.03] p-4 transition-colors duration-200 hover:border-coral-soft/70 hover:bg-white/[0.07] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-coral;
   }
   .form-label {
     @apply mb-2 block text-sm font-semibold;
   }
   .form-input {
-    @apply block w-full rounded-lg border border-wesolve-green-200 bg-white px-4 py-3 text-base text-wesolve-green-950 transition-[border-color,box-shadow] duration-200 placeholder:text-wesolve-green-400 hover:border-wesolve-green-400 focus:border-wesolve-green-600 focus:outline-none focus:ring-4 focus:ring-wesolve-accent-200/60 dark:border-wesolve-green-700 dark:bg-wesolve-green-950 dark:text-white dark:focus:border-wesolve-accent-400 dark:focus:ring-wesolve-accent-400/20;
+    @apply block w-full rounded-lg border border-line bg-surface px-4 py-3 text-base text-ink transition-[border-color,box-shadow] duration-200 placeholder:text-muted hover:border-muted focus:border-ink focus:outline-none focus:ring-4 focus:ring-coral-soft/40 dark:border-dark-line dark:bg-night dark:text-white dark:placeholder:text-dark-muted dark:focus:border-coral-soft dark:focus:ring-coral-soft/20;
   }
   .device-tablet {
     @apply relative mx-auto rounded-[1.25rem] bg-[#0d1210] p-[2.4%] shadow-[0_50px_100px_-40px_rgba(0,0,0,0.85),inset_0_0_0_1px_rgba(255,255,255,0.12)] ring-1 ring-black/60;
@@ -142,19 +142,19 @@ button svg[x-show="open"] {
     @apply h-full w-full scale-[1.04] object-cover;
   }
   .tag {
-    @apply inline-flex rounded-md bg-wesolve-green-100 px-2.5 py-1 text-xs font-semibold text-wesolve-green-800 dark:bg-wesolve-green-800 dark:text-wesolve-green-100;
+    @apply inline-flex rounded-md bg-warm px-2.5 py-1 text-xs font-semibold text-ink dark:bg-dark-warm dark:text-dark-muted;
   }
 }
 
 .service-card::after {
   content: '';
-  @apply pointer-events-none absolute -bottom-20 -right-20 h-52 w-52 rounded-full bg-wesolve-accent-200/40 blur-3xl transition-transform duration-500;
+  @apply pointer-events-none absolute -bottom-20 -right-20 h-52 w-52 rounded-full bg-coral-soft/25 blur-3xl transition-transform duration-500;
 }
 .service-card > * { position: relative; z-index: 1; }
 .service-card:hover::after { transform: translate(-12px, -12px) scale(1.12); }
 .case-card:hover .case-image { transform: scale(1.035); }
 .case-overlay {
-  background: linear-gradient(to top, rgba(8, 28, 22, 0.98) 0%, rgba(8, 28, 22, 0.72) 43%, transparent 78%);
+  background: linear-gradient(to top, rgba(23, 31, 53, 0.98) 0%, rgba(23, 31, 53, 0.72) 43%, transparent 78%);
 }
 
 .timeline {
@@ -168,25 +168,17 @@ button svg[x-show="open"] {
   @apply relative grid grid-cols-[2rem_1fr] gap-5 md:block;
 }
 .timeline-node {
-  @apply relative z-10 grid h-8 w-8 place-items-center rounded-full border border-wesolve-accent-300 bg-wesolve-green-950 text-xs font-semibold tabular-nums text-wesolve-accent-300 md:mx-auto;
+  @apply relative z-10 grid h-8 w-8 place-items-center rounded-full border border-orange bg-night text-xs font-semibold tabular-nums text-node-text md:mx-auto;
 }
 .timeline-content {
   @apply pb-3 md:mt-8 md:border-t md:border-white/10 md:px-5 md:pt-7 md:text-center;
-}
-
-.hero-panel {
-  background-image:
-    linear-gradient(rgba(120, 170, 146, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(120, 170, 146, 0.08) 1px, transparent 1px),
-    radial-gradient(circle at 82% 28%, rgba(54, 201, 154, 0.14), transparent 32%);
-  background-size: 64px 64px, 64px 64px, auto;
 }
 
 .nav-dark .nav-link { color: #fff !important; }
 .nav-dark .nav-logo { filter: brightness(0) invert(1); }
 .nav-dark .nav-toggle { color: #fff !important; border-color: rgba(255, 255, 255, 0.25) !important; }
 .nav-dark .nav-burger { background-color: #fff !important; }
-.nav-dark .nav-cta { background-color: #36c99a !important; color: #081c16 !important; }
+.nav-dark .nav-cta { background-color: theme('colors.coral-soft') !important; color: theme('colors.night') !important; }
 
 /* ---------- Animationen Startseite ---------- */
 /* 1. Hero: einmalige, gestaffelte Ladesequenz */
@@ -210,7 +202,7 @@ button svg[x-show="open"] {
 .js-reveal .timeline.is-visible::before { transform: none; }
 .js-reveal .timeline .timeline-node { opacity: .25; transform: scale(.6); transition: opacity .4s ease, transform .5s cubic-bezier(.22,1,.36,1), box-shadow .6s ease; }
 .js-reveal .timeline .timeline-content { opacity: 0; transform: translateY(12px); transition: opacity .6s ease, transform .6s ease; }
-.js-reveal .timeline.is-visible .timeline-node { opacity: 1; transform: none; box-shadow: 0 0 0 6px rgba(54, 201, 154, .15); }
+.js-reveal .timeline.is-visible .timeline-node { opacity: 1; transform: none; box-shadow: 0 0 0 6px rgba(255, 155, 88, .14); }
 .js-reveal .timeline.is-visible .timeline-content { opacity: 1; transform: none; }
 .js-reveal .timeline.is-visible .timeline-step:nth-child(2) > * { transition-delay: .45s; }
 .js-reveal .timeline.is-visible .timeline-step:nth-child(3) > * { transition-delay: .9s; }
@@ -221,11 +213,11 @@ button svg[x-show="open"] {
 .service-card > span:last-child { transition: transform .25s ease, color .2s; }
 .service-card:hover > span:last-child { transform: translateX(4px); }
 
-/* Navigation: Unterstrich wächst von links (hell: Grün, dunkel/Hero: Mint) */
+/* Navigation: Unterstrich wächst von links (hell: Koralle, dunkel/Hero: helle Koralle) */
 .nav-underline { position: relative; }
-.nav-underline::after { content: ''; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; border-radius: 2px; background: theme('colors.wesolve-green.600'); transform: scaleX(0); transform-origin: left; transition: transform .3s cubic-bezier(.6,0,.3,1); }
+.nav-underline::after { content: ''; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; border-radius: 2px; background: theme('colors.coral'); transform: scaleX(0); transform-origin: left; transition: transform .3s cubic-bezier(.6,0,.3,1); }
 .nav-underline:hover::after, .nav-underline:focus-visible::after { transform: scaleX(1); }
-.dark .nav-underline::after, .nav-dark .nav-underline::after { background: theme('colors.wesolve-accent.400'); }
+.dark .nav-underline::after, .nav-dark .nav-underline::after { background: theme('colors.coral-soft'); }
 
 @media (prefers-reduced-motion: reduce) {
   .hero-in, .hero-art, .hero-float { animation: none !important; }
@@ -264,8 +256,8 @@ button svg[x-show="open"] {
 .js-reveal .feature-grid.is-visible .feature-item:nth-child(5) { transition-delay: .32s; }
 .js-reveal .feature-grid.is-visible .feature-item:nth-child(6) { transition-delay: .4s; }
 
-.contact-channel > svg { color: theme('colors.wesolve-green.300'); transition: transform .25s ease, color .2s; }
-.contact-channel:hover > svg { transform: translateX(4px); color: theme('colors.wesolve-accent.300'); }
+.contact-channel > svg { color: theme('colors.dark-muted'); transition: transform .25s ease, color .2s; }
+.contact-channel:hover > svg { transform: translateX(4px); color: theme('colors.coral-soft'); }
 
 /* Zeitleiste mit vier Schritten */
 @media (min-width: 768px) {
@@ -275,21 +267,21 @@ button svg[x-show="open"] {
 /* FAQ: Plus dreht sich zum Kreuz */
 .faq-icon svg { transition: transform .3s cubic-bezier(.22,1,.36,1); }
 .faq-icon.is-open svg { transform: rotate(45deg); }
-.faq-btn:focus-visible { outline: 2px solid theme('colors.wesolve-green.500'); outline-offset: 4px; border-radius: 4px; }
+.faq-btn:focus-visible { outline: 2px solid theme('colors.coral-text'); outline-offset: 4px; border-radius: 4px; }
 
 /* Rechtliche Seiten: ruhige Lesetypografie ohne Klassen im Fließtext */
-.legal { @apply max-w-[68ch] leading-relaxed text-wesolve-green-800 dark:text-wesolve-green-100; }
-.legal section + section { @apply mt-12 border-t border-wesolve-green-200 pt-12 dark:border-wesolve-green-800; }
-.legal h2 { @apply scroll-mt-28 text-2xl font-semibold tracking-[-0.025em] text-wesolve-green-950 dark:text-white; }
-.legal h3 { @apply mt-8 text-lg font-semibold text-wesolve-green-950 dark:text-white; }
-.legal h4 { @apply mt-6 font-semibold text-wesolve-green-950 dark:text-white; }
+.legal { @apply max-w-[68ch] leading-relaxed text-muted dark:text-dark-muted; }
+.legal section + section { @apply mt-12 border-t border-line pt-12 dark:border-dark-line; }
+.legal h2 { @apply scroll-mt-28 text-2xl font-semibold tracking-[-0.025em] text-ink dark:text-dark-heading; }
+.legal h3 { @apply mt-8 text-lg font-semibold text-ink dark:text-dark-heading; }
+.legal h4 { @apply mt-6 font-semibold text-ink dark:text-dark-heading; }
 .legal h2 + *, .legal h3 + *, .legal h4 + * { @apply mt-3; }
 .legal p + p { @apply mt-3; }
 .legal p { @apply mb-0; }
 .legal ul { @apply mt-3 list-disc space-y-1 pl-5; }
-.legal a { @apply break-words font-medium text-wesolve-green-700 underline decoration-wesolve-accent-400 decoration-2 underline-offset-2 hover:text-wesolve-green-900 dark:text-wesolve-accent-300 dark:hover:text-white; }
-.legal > p:last-child { @apply mt-12 text-sm text-wesolve-green-600 dark:text-wesolve-green-300; }
-.toc-link { @apply -ml-px block border-l-2 border-transparent py-1.5 pl-4 text-wesolve-green-700 transition-colors hover:border-wesolve-accent-400 hover:text-wesolve-green-950 dark:text-wesolve-green-200 dark:hover:text-white; }
+.legal a { @apply break-words font-medium text-coral-text underline decoration-coral decoration-2 underline-offset-2 hover:text-ink dark:text-dark-accent-text dark:hover:text-dark-heading; }
+.legal > p:last-child { @apply mt-12 text-sm text-muted dark:text-dark-muted; }
+.toc-link { @apply -ml-px block border-l-2 border-transparent py-1.5 pl-4 text-muted transition-colors hover:border-coral hover:text-ink dark:text-dark-muted dark:hover:text-dark-heading; }
 
 /* Danke-Seite: Haken zeichnet sich einmal */
 .success-ring { stroke-dasharray: 227; stroke-dashoffset: 227; animation: draw .7s cubic-bezier(.6,0,.3,1) .15s forwards; }
@@ -299,14 +291,14 @@ button svg[x-show="open"] {
 
 
 /* Linien-Illustrationen (Leistungsseiten): Farben über Klassen, damit Hell/Dunkel stimmt */
-.ill { @apply h-auto w-full text-wesolve-green-800 dark:text-wesolve-accent-300; }
+.ill { @apply h-auto w-full text-ink dark:text-coral-soft; }
 .ill .ill-paper { fill: #fff; }
-.ill .ill-soft { fill: theme('colors.wesolve-green.100'); }
-.ill .ill-accent { fill: theme('colors.wesolve-accent.300'); }
+.ill .ill-soft { fill: theme('colors.warm'); }
+.ill .ill-accent { fill: theme('colors.coral-soft'); }
 .ill .ill-none { fill: none; }
-.dark .ill .ill-paper { fill: theme('colors.wesolve-green.900'); }
-.dark .ill .ill-soft { fill: theme('colors.wesolve-green.800'); }
-.dark .ill .ill-accent { fill: theme('colors.wesolve-accent.700'); }
+.dark .ill .ill-paper { fill: theme('colors.ink'); }
+.dark .ill .ill-soft { fill: theme('colors.dark-warm'); }
+.dark .ill .ill-accent { fill: theme('colors.coral-text'); }
 /* Akzentflächen ploppen beim Einblenden kurz auf */
 .js-reveal .ill-wrap .ill-accent { transform-box: fill-box; transform-origin: center; transform: scale(.6); opacity: 0; transition: transform .5s cubic-bezier(.22,1,.36,1) .4s, opacity .3s ease .4s; }
 .js-reveal .ill-wrap.is-visible .ill-accent { transform: none; opacity: 1; }
@@ -314,10 +306,10 @@ button svg[x-show="open"] {
 
 /* Kleine Illustrationen in den Leistungskarten der Startseite */
 .ill-sm { stroke-width: 3.5; }
-.ill.ill-on-dark { color: theme('colors.wesolve-accent.300'); }
-.ill.ill-on-dark .ill-paper { fill: theme('colors.wesolve-green.900'); }
-.ill.ill-on-dark .ill-soft { fill: theme('colors.wesolve-green.800'); }
-.ill.ill-on-dark .ill-accent { fill: theme('colors.wesolve-accent.700'); }
+.ill.ill-on-dark { color: theme('colors.coral-soft'); }
+.ill.ill-on-dark .ill-paper { fill: theme('colors.ink'); }
+.ill.ill-on-dark .ill-soft { fill: theme('colors.dark-warm'); }
+.ill.ill-on-dark .ill-accent { fill: theme('colors.coral-text'); }
 .card-ill { transition: transform .4s cubic-bezier(.22,1,.36,1); transform-origin: top right; }
 .service-card:hover .card-ill { transform: rotate(-3deg) scale(1.05); }
 @media (prefers-reduced-motion: reduce) { .card-ill { transition: none; } }

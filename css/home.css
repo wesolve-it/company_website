@@ -279,67 +279,22 @@
 }
 
 .home-logo-viewport {
-  container-type: inline-size;
-  overflow-x: auto;
   border: 1px solid var(--line);
   border-radius: 1rem;
   background: linear-gradient(105deg, var(--paper), #fff 46%, #fff7f2);
 }
 
-.home-logo-track { display: flex; width: max-content; }
-
 .home-client-logos {
-  display: flex;
-  flex: none;
-  min-width: 100cqw;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(clamp(6.5rem, 11vw, 8.5rem), 1fr));
   padding-block: .375rem;
 }
 
-.home-client-logos li {
-  flex: 1 0 clamp(7.25rem, 12vw, 10rem);
-  width: clamp(7.25rem, 12vw, 10rem);
+/* Schmale Screens: drei Spalten, eine unvollständige letzte Reihe steht mittig */
+@media (max-width: 639px) {
+  .home-client-logos { display: flex; flex-wrap: wrap; justify-content: center; }
+  .home-client-logos li { flex: 0 0 33.333%; }
 }
-
-.home-client-logos-copy { display: none; }
-
-@keyframes home-logo-scroll {
-  to { transform: translateX(-50%); }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .home-logo-animated { overflow: clip; }
-  .home-logo-animated .home-logo-track { animation: home-logo-scroll var(--logo-duration) linear infinite; }
-  .home-logo-animated .home-client-logos-copy { display: flex; }
-
-  .home-logo-animated:has(.home-client-logos a:focus-visible) { overflow-x: auto; }
-  .home-logo-animated:has(.home-client-logos a:focus-visible) .home-logo-track { animation: none; }
-  .home-logo-animated:has(.home-client-logos a:focus-visible) .home-client-logos-copy { display: none; }
-}
-
-@media (hover: hover) {
-  .home-logo-viewport:hover .home-logo-track { animation-play-state: paused; }
-}
-
-.home-logo-animated.is-paused .home-logo-track { animation-play-state: paused; }
-
-.home-logo-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: .5rem;
-  min-height: 44px;
-  margin: .25rem 0 0 auto;
-  padding-inline: .75rem;
-  border-radius: .625rem;
-  color: var(--muted);
-  font-size: .875rem;
-  font-weight: 600;
-}
-.home-logo-toggle:not([hidden]) { display: flex; }
-.home-logo-toggle[hidden] { display: none; }
-.home-logo-toggle:hover { color: var(--accent-text); background: var(--warm); }
-.home-logo-toggle svg { width: 1rem; height: 1rem; }
-.home-logo-toggle[aria-pressed="true"] .home-logo-toggle-pause,
-.home-logo-toggle[aria-pressed="false"] .home-logo-toggle-play { display: none; }
 
 .home-client-logos a {
   display: grid;
@@ -543,6 +498,7 @@
 }
 
 .home-service-detail strong { color: var(--heading); }
+.home-service-detail p { max-width: 65ch; }
 .home-service-detail p + p { margin-top: .375rem; }
 
 .home-service-link {
@@ -665,7 +621,6 @@
   margin-top: clamp(1.5rem, 4vw, 3rem);
   padding: clamp(1.25rem, 4vw, 3rem);
   border-radius: 1.125rem;
-  background-image: radial-gradient(ellipse at right top, var(--night-glow), transparent 70%);
 }
 
 .home-work-contact :is(h2, h3) {
@@ -806,9 +761,7 @@
   color: var(--node-text);
 }
 
-.js-reveal .brand-page .timeline.is-visible .timeline-node {
-  box-shadow: 0 0 0 6px #ff9b5824;
-}
+.js-reveal .brand-page .timeline.is-visible .timeline-node { box-shadow: none; }
 
 .home-quickcheck {
   border-color: #ff9b5859;
@@ -1039,10 +992,6 @@
   .brand-page .nav-toggle { flex: none; }
 }
 
-.brand-page footer .border-wesolve-green-800 { border-color: #414b65; }
-.brand-page footer .text-wesolve-green-100,
-.brand-page footer .text-wesolve-green-200,
-.brand-page footer .text-wesolve-green-300 { color: var(--muted); }
 
 .home-orbit-icon {
   position: absolute;
@@ -1549,7 +1498,7 @@
 }
 
 .contact-form .form-input:focus-visible { outline-offset: 2px; }
-.contact-consent { accent-color: var(--accent-text); }
+.contact-consent { width: 1.25rem; height: 1.25rem; margin-top: .125rem; accent-color: var(--accent-text); }
 
 .contact-form [data-netlify-recaptcha]:empty { display: none; }
 .contact-form [data-netlify-recaptcha] { overflow-x: auto; }
@@ -1655,6 +1604,7 @@
 .case-browser-bar span:nth-child(2) { background: var(--orange); }
 .case-browser-bar span:nth-child(3) { background: #b9c5e6; }
 .case-browser-frame img { width: 100%; height: auto; }
+.case-tablet figcaption,
 .case-browser figcaption { margin-top: .75rem; color: #c6cddd; font-size: .8125rem; text-wrap: balance; }
 
 .service-detail-benefit { border-color: var(--line); }
@@ -1830,6 +1780,8 @@
 #cc-main .cm__title { font-size: 1.125rem; }
 #cc-main .cm__desc,
 #cc-main .pm__section-desc { line-height: 1.6; }
+/* Rechtliche Links im Banner-Fuß: mindestens 24px Tippfläche (WCAG 2.5.8) */
+#cc-main .cm__footer .cc__link { display: inline-flex; align-items: center; min-height: 1.5rem; }
 #cc-main .cm__btn,
 #cc-main .pm__btn { font-weight: 650; }
 #cc-main .cc__link,

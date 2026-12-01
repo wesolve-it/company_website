@@ -138,32 +138,25 @@
   <section class="home-trust px-4 sm:px-6" aria-labelledby="trust-title">
     <div class="mx-auto max-w-screen-xl">
       <p id="trust-title" class="home-trust-label">Unternehmen, für die ich entwickelt habe</p>
-      <div id="client-logo-strip" class="home-logo-viewport">
-        <div class="home-logo-track">
+      <div class="home-logo-viewport">
           <ul class="home-client-logos">
-            <li><a href="/referenzen/fc-nuernberg"><img src="./assets/img/home-logos/fcn.png" width="112" height="112" alt="1. FC Nürnberg" class="home-client-logo-crest"></a></li>
-            <li><a href="/referenzen/sportweber-schnaittach"><img src="./assets/img/home-logos/sportweber.png" width="240" height="134" alt="Sport-Weber" class="home-client-logo-sport"></a></li>
-            <li><a href="/referenzen/lubu-restaurant"><img src="./assets/img/home-logos/lubu.png" width="240" height="60" alt="LU-BU Asian Food" class="home-client-logo-light"></a></li>
-            <li><a href="/referenzen/rootd"><img src="./assets/img/home-logos/rootd.png" width="240" height="76" alt="ROOTD."></a></li>
-            <li><a href="/referenzen/alfafood"><img src="./assets/img/home-logos/alfafood.png" width="101" height="112" alt="Alfafood" class="home-client-logo-crest"></a></li>
-            <li><a href="/referenzen/rooted-merch"><img src="./assets/img/home-logos/rooted-merch.png" width="240" height="100" alt="ROOTED Merch"></a></li>
+            <li><a href="/referenzen/fc-nuernberg"><img loading="lazy" decoding="async" src="./assets/img/home-logos/fcn.png" width="112" height="112" alt="1. FC Nürnberg" class="home-client-logo-crest"></a></li>
+            <li><a href="/referenzen/sportweber-schnaittach"><img loading="lazy" decoding="async" src="./assets/img/home-logos/sportweber.png" width="240" height="134" alt="Sport-Weber" class="home-client-logo-sport"></a></li>
+            <li><a href="/referenzen/lubu-restaurant"><img loading="lazy" decoding="async" src="./assets/img/home-logos/lubu.png" width="240" height="60" alt="LU-BU Asian Food" class="home-client-logo-light"></a></li>
+            <li><a href="/referenzen/rootd"><img loading="lazy" decoding="async" src="./assets/img/home-logos/rootd.png" width="240" height="76" alt="ROOTD."></a></li>
+            <li><a href="/referenzen/alfafood"><img loading="lazy" decoding="async" src="./assets/img/home-logos/alfafood.png" width="101" height="112" alt="Alfafood" class="home-client-logo-crest"></a></li>
+            <li><a href="/referenzen/rooted-merch"><img loading="lazy" decoding="async" src="./assets/img/home-logos/rooted-merch.png" width="240" height="100" alt="ROOTED Merch"></a></li>
             <li>
               <a href="/referenzen/dieschokoecke">
                 <span class="home-client-logo-chocolate">
-                  <img src="./assets/img/home-logos/dieschokoecke.png" width="240" height="118" alt="dieschokoecke">
-                  <img class="home-client-logo-chocolate-wordmark" src="./assets/img/home-logos/dieschokoecke.png" width="240" height="118" alt="" aria-hidden="true">
+                  <img loading="lazy" decoding="async" src="./assets/img/home-logos/dieschokoecke.png" width="240" height="118" alt="dieschokoecke">
+                  <img loading="lazy" decoding="async" class="home-client-logo-chocolate-wordmark" src="./assets/img/home-logos/dieschokoecke.png" width="240" height="118" alt="" aria-hidden="true">
                 </span>
               </a>
             </li>
-            <li><a href="/referenzen/tobias-herrmann"><img src="./assets/img/home-logos/tobias-herrmann.png" width="240" height="64" alt="Tobias Herrmann" class="home-client-logo-gold"></a></li>
+            <li><a href="/referenzen/tobias-herrmann"><img loading="lazy" decoding="async" src="./assets/img/home-logos/tobias-herrmann.png" width="240" height="64" alt="Tobias Herrmann" class="home-client-logo-gold"></a></li>
           </ul>
-        </div>
       </div>
-      <button type="button" class="home-logo-toggle" aria-controls="client-logo-strip" aria-pressed="false" hidden>
-        <svg class="home-logo-toggle-pause" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 4.5v11M13 4.5v11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        <svg class="home-logo-toggle-play" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 4.5v11l8.5-5.5z" fill="currentColor"/></svg>
-        <span>Laufband anhalten</span>
-      </button>
       <ul class="home-trust-metrics" aria-label="Erfahrung, Kunden und Projekte in Zahlen">
         <li><strong>7+</strong><span>Jahre Erfahrung</span></li>
         <li><strong>10+</strong><span>Kunden betreut</span></li>
@@ -416,30 +409,6 @@
 <script src="/js/xmas.js" defer></script>
 <div id="footer-placeholder"></div>
 <script>
-  const logoStrip = document.getElementById('client-logo-strip');
-  const logoTrack = logoStrip.querySelector('.home-logo-track');
-  const logoList = logoTrack.querySelector('.home-client-logos');
-  const logoCopy = logoList.cloneNode(true);
-
-  logoCopy.classList.add('home-client-logos-copy');
-  logoCopy.setAttribute('aria-hidden', 'true');
-  logoCopy.querySelectorAll('a').forEach(link => { link.tabIndex = -1; });
-  logoTrack.append(logoCopy);
-  logoTrack.style.setProperty('--logo-duration', `${logoList.children.length * 4}s`);
-  logoStrip.classList.add('home-logo-animated');
-
-  // Laufband anhalten/fortsetzen (WCAG 2.2.2), nur sichtbar, wenn es sich bewegt
-  const logoToggle = document.querySelector('.home-logo-toggle');
-  if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
-    logoToggle.hidden = false;
-    logoToggle.addEventListener('click', () => {
-      const paused = logoToggle.getAttribute('aria-pressed') !== 'true';
-      logoToggle.setAttribute('aria-pressed', String(paused));
-      logoStrip.classList.toggle('is-paused', paused);
-      logoToggle.querySelector('span').textContent = paused ? 'Laufband fortsetzen' : 'Laufband anhalten';
-    });
-  }
-
   // Karten und Zeitleiste einmalig einblenden, sobald sie ins Bild scrollen
   if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.documentElement.classList.add('js-reveal');
