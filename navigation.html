@@ -29,11 +29,11 @@
       <div class="flex items-center gap-4">
         <nav aria-label="Hauptnavigation" class="hidden items-center gap-8 text-[15px] font-semibold md:flex">
           <a href="/" class="nav-link nav-underline text-neutral-900 transition-colors duration-200 hover:text-wesolve-green-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500 dark:text-neutral-100">Home</a>
-          <a href="/referenzen" class="nav-link nav-underline text-neutral-900 transition-colors duration-200 hover:text-wesolve-green-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500 dark:text-neutral-100">Referenzen</a>
           <a href="/leistungen" class="nav-link nav-underline text-neutral-900 transition-colors duration-200 hover:text-wesolve-green-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500 dark:text-neutral-100">Leistungen</a>
-          <a data-umami-event="nav-kontakt" href="/kontakt" class="nav-cta rounded-lg bg-wesolve-green-700 px-5 py-2.5 text-white transition-colors duration-200 hover:bg-wesolve-green-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500 dark:bg-wesolve-green-200 dark:text-wesolve-green-950 dark:hover:bg-wesolve-green-100">Kontakt</a>
+          <a href="/referenzen" class="nav-link nav-underline text-neutral-900 transition-colors duration-200 hover:text-wesolve-green-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500 dark:text-neutral-100">Referenzen</a>
+          <a href="/ueber-mich" class="nav-link nav-underline text-neutral-900 transition-colors duration-200 hover:text-wesolve-green-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500 dark:text-neutral-100">Über mich</a>
+          <a data-umami-event="nav-kontakt" href="/kontakt" class="nav-cta rounded-lg bg-wesolve-green-700 px-5 py-2.5 text-white transition-colors duration-200 hover:bg-wesolve-green-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500 dark:bg-wesolve-green-200 dark:text-wesolve-green-950 dark:hover:bg-wesolve-green-100">Erstgespräch</a>
         </nav>
-        <a data-lang-switch href="/en/" hreflang="en" lang="en" aria-label="Switch to English" class="nav-link flex h-10 items-center rounded-lg px-2 text-sm font-semibold text-neutral-900 transition-colors duration-200 hover:text-wesolve-green-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wesolve-green-500 dark:text-neutral-100">EN</a>
         <button
           @click="window.toggleTheme()"
           aria-label="Farbschema umschalten"
@@ -102,11 +102,14 @@
         <a href="/" class="group flex items-center gap-3 text-neutral-900 dark:text-neutral-100">
           <span class="h-1.5 w-1.5 bg-wesolve-accent-400 opacity-0 transition-opacity duration-300 group-hover:opacity-100"></span>Home
         </a>
+        <a href="/leistungen" class="group flex items-center gap-3 text-neutral-900 dark:text-neutral-100">
+          <span class="h-1.5 w-1.5 bg-wesolve-accent-400 opacity-0 transition-opacity duration-300 group-hover:opacity-100"></span>Leistungen
+        </a>
         <a href="/referenzen" class="group flex items-center gap-3 text-neutral-900 dark:text-neutral-100">
           <span class="h-1.5 w-1.5 bg-wesolve-accent-400 opacity-0 transition-opacity duration-300 group-hover:opacity-100"></span>Referenzen
         </a>
-        <a href="/leistungen" class="group flex items-center gap-3 text-neutral-900 dark:text-neutral-100">
-          <span class="h-1.5 w-1.5 bg-wesolve-accent-400 opacity-0 transition-opacity duration-300 group-hover:opacity-100"></span>Leistungen
+        <a href="/ueber-mich" class="group flex items-center gap-3 text-neutral-900 dark:text-neutral-100">
+          <span class="h-1.5 w-1.5 bg-wesolve-accent-400 opacity-0 transition-opacity duration-300 group-hover:opacity-100"></span>Über mich
         </a>
         <a data-umami-event="nav-kontakt" href="/kontakt" class="group flex items-center gap-3 text-neutral-900 dark:text-neutral-100">
           <span class="h-1.5 w-1.5 bg-wesolve-accent-400 opacity-0 transition-opacity duration-300 group-hover:opacity-100"></span>Kontakt
