@@ -1039,10 +1039,6 @@
   .brand-page .nav-toggle { flex: none; }
 }
 
-.brand-page footer .border-wesolve-green-800 { border-color: #414b65; }
-.brand-page footer .text-wesolve-green-100,
-.brand-page footer .text-wesolve-green-200,
-.brand-page footer .text-wesolve-green-300 { color: var(--muted); }
 
 .home-orbit-icon {
   position: absolute;

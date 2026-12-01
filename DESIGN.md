@@ -124,7 +124,7 @@ The site reads like a well-kept workshop notebook: ink-blue type on warm white p
 
 Density is relaxed. Sections breathe, headlines are large and tightly tracked, and proof (real client projects, real results) is shown as concrete cards rather than claims. Dark night-blue bands act as calm counterweights: the process timeline and the closing contact banner on sub-pages, plus the footer. Thin orbit rings borrowed from the hero frame the top of every page so the whole site feels like one place.
 
-Implementation lives in `css/home.css`, scoped under `.brand-page` (pages opt in with that body class). The older forest-green Tailwind palette in `tailwind.config.js` is legacy and must not be used on brand pages.
+Implementation lives in `css/home.css`, scoped under `.brand-page` (pages opt in with that body class). `tailwind.config.js` exposes the same palette as Tailwind color tokens (`ink`, `coral`, `line`, `dark-line`, …) for utility classes in the partials and `css/tailwind.css` components.
 
 **Key Characteristics:**
 - Ink blue for reading, coral/orange for signalling, warm white for space
@@ -239,7 +239,7 @@ Tablet and phone frames (`device-tablet`, `device-phone`) and a browser frame wi
 - **Do** keep one primary action per section; secondary paths are text links.
 
 ### Don't:
-- **Don't** use the legacy `wesolve-green-*` or `wesolve-accent-*` Tailwind colours on brand pages.
+- **Don't** reintroduce the removed forest-green/mint palette; use the DESIGN.md tokens in `tailwind.config.js`.
 - **Don't** fill large areas with coral or orange.
 - **Don't** use typefaces other than Onest.
 - **Don't** put the dark logo on a dark background behind a light box; use `wesolve-tinte-koralle-hell.svg` on dark surfaces.
